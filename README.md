@@ -88,7 +88,7 @@ Full-Stack & Mobile Software Engineer based in Quezon City, Philippines. Buildin
 
 ### `> print(quote)`
 
-> *"First, solve problem. Then, write code."*
+> *""*
 
 ---
 
